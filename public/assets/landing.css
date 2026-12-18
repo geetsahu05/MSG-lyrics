@@ -274,13 +274,6 @@
 .lp-diagram > .dg { position: absolute; inset: var(--s-5); width: auto; z-index: 1; }
 @media (max-width: 639px) { .lp-diagram { --p-h: 560px; } }
 
-/* ================================================================ #questions: the publik pitch */
-.lp-pitch { font-size: var(--t-body); line-height: 1.6; color: var(--ink); }
-.lp-pitch p { margin: 0 0 var(--s-4); max-width: 46ch; }
-.lp-pitch a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in oklab, var(--ink) 35%, transparent); }
-.lp-pitch a:hover { text-decoration-color: currentColor; }
-.lp-pitch .pk-pitch-cta { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
-
 /* ================================================================ footer */
 .footer__legal span a { color: inherit; }
 @media (min-width: 1024px) { #looks > .wrap > .grid { flex: 1 1 auto; min-height: 0; align-items: stretch; } }
@@ -300,18 +293,6 @@
   #ways .panel { --p-h: 288px; }
   .lp-result .lp-tag, .lp-result .lp-dur { display: none; }
 }
-
-/* the publik sign-in screen (/app's first screen) under the pitch, on the lit ground */
-.lp-gate { display: grid; place-items: center; padding: var(--s-6); border-radius: var(--r-lg); background:
-    radial-gradient(70% 90% at 12% 0%, color-mix(in oklab, var(--ground-surface) 92%, white), transparent 70%),
-    radial-gradient(60% 80% at 100% 100%, color-mix(in oklab, var(--ground-accent) 34%, var(--ground-bg)), transparent 72%), var(--ground-bg); }
-.lp-gate__card { display: grid; justify-items: start; gap: 10px; width: min(100%, 400px); padding: 22px; border-radius: 18px; background: #0b0a0d; border: 1px solid #1f1c22; color: #f3efe9;
-  box-shadow: 0 24px 44px -26px rgb(0 0 0 / .6); font: 14px/1.45 var(--font-text); }
-.lp-gate__app { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; }
-.lp-gate__app img { border-radius: 6px; }
-.lp-gate__title { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
-.lp-gate__body { color: #b9b3ad; }
-.lp-gate__btn { display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border-radius: 999px; background: #f3efe9; color: #0b0a0c; font-weight: 500; font-size: 14px; }
 
 /* the close keeps the page's one primary look on the lit ground (one action, one look) */
 .closing .btn--primary { background: var(--p-action); color: var(--p-action-ink); }

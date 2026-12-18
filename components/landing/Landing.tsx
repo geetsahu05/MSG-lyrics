@@ -11,12 +11,11 @@
 // This component holds no state, so React never redraws the static markup the kit's scripts work on.
 // The live parts (components/landing/Live.tsx) keep their own state.
 import { useEffect } from "react";
-import { PublikPitch } from "@/components/PublikGate";
 import { AppWindow, HeroScreen, LooksDemo } from "./Live";
-import { FileFragment, FollowFragment, GateFragment, Platforms, SearchFragment } from "./Pieces";
+import { FileFragment, FollowFragment, Platforms, SearchFragment } from "./Pieces";
 
 const REPO = "https://github.com/VedSoni-dev/backlit";
-const SIGN_IN = "Sign in free with publik";
+const OPEN_APP = "Open backlit, it's free";
 const KIT_CSS = ["system.css", "ui/cards.css", "ui/base.css", "motion/motion.css", "layout/layout.css", "icons/icon.css", "diagrams/diagram.css"];
 const KIT_JS = ["system.js", "motion/motion.js", "layout/layout.js", "diagrams/mount.js"];
 const HTML_ATTRS = `(function(){var d=document.documentElement;d.setAttribute('data-type','software');d.setAttribute('data-radius','round');d.setAttribute('data-ground','sand');d.setAttribute('data-buttons','pill');d.setAttribute('data-motion','');d.classList.add('m-enter','mo-js');setTimeout(function(){d.classList.add('m-enter-done')},700);setTimeout(function(){d.classList.add('mo-safe')},2500)})();`;
@@ -74,7 +73,7 @@ export function Landing() {
             <div className="nav__item"><a className="nav__link" href="#questions">Questions</a></div>
           </nav>
           <div className="nav__actions">
-            <a className="btn btn--primary" href="/app">{SIGN_IN}</a>
+            <a className="btn btn--primary" href="/app">{OPEN_APP}</a>
           </div>
           <button className="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
             <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
@@ -91,7 +90,7 @@ export function Landing() {
               <h1 id="hero-h">Synced lyrics and screen-edge glow</h1>
               <p className="hero__lead">Play a song and your screen&apos;s edges glow in its cover&apos;s colours as the lyrics land word by word.</p>
               <div className="btn-row">
-                <a className="btn btn--primary" href="/app">{SIGN_IN}{ARROW}</a>
+                <a className="btn btn--primary" href="/app">{OPEN_APP}{ARROW}</a>
               </div>
             </div>
             <div className="hero__window">
@@ -228,14 +227,12 @@ export function Landing() {
           </div>
         </section>
 
-        {/* QUESTIONS: every answer open; the publik pitch beside them */}
+        {/* QUESTIONS: every answer open */}
         <section className="section g2m" id="questions" aria-labelledby="questions-h">
           <div className="wrap">
             <div className="grid grid--top">
               <div className="span-5 stack-5">
                 <h2 id="questions-h">Questions</h2>
-                <PublikPitch appName="backlit" className="lp-pitch" />
-                <GateFragment />
               </div>
               <div className="faq span-6 start-7">
                 <div className="faq__item">
@@ -265,9 +262,9 @@ export function Landing() {
           <div className="closing__cta close--type">
             <div className="section-head">
               <h2 id="close-h">Turn the lamp off and play a song</h2>
-              <p>Free and MIT licensed. Sign in with a free publik account, then pick a song.</p>
+              <p>Free and MIT licensed. No account needed: open it and pick a song.</p>
             </div>
-            <a className="btn btn--primary btn--xl btn--wide" href="/app">{SIGN_IN}{ARROW}</a>
+            <a className="btn btn--primary btn--xl btn--wide" href="/app">{OPEN_APP}{ARROW}</a>
           </div>
           <div className="closing__links">
             <div className="grid">

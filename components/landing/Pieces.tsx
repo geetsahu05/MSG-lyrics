@@ -56,20 +56,3 @@ export function Platforms({ ids }: { ids: ("apple" | "windows" | "linux-tux" | "
   const size = { apple: [17, 20], windows: [20, 20], "linux-tux": [17, 20], chrome: [20, 20] } as const;
   return <span className="lp-platforms">{ids.map((id) => <span key={id} className="ic-tile lp-tile lp-tile--sm"><Ic id={id} alt={name[id]} w={size[id][0]} h={size[id][1]} /></span>)}</span>;
 }
-
-/** The first screen of /app: backlit's sign-in with publik (components/PublikGate.tsx, its words from lib/publik.ts). */
-export function GateFragment() {
-  return (
-    <div className="lp-gate" role="img" aria-label="backlit's first screen: Sign in with publik, with the button that opens publik in your browser.">
-      <div className="lp-gate__card" aria-hidden="true">
-        <span className="lp-gate__app">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icon.svg" alt="" width="22" height="22" />backlit
-        </span>
-        <b className="lp-gate__title">Sign in with publik</b>
-        <span className="lp-gate__body">This app uses your publik account. Click Sign in with publik, then sign in in your browser.</span>
-        <span className="lp-gate__btn">Sign in with publik</span>
-      </div>
-    </div>
-  );
-}
